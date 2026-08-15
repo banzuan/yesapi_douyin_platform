@@ -1,6 +1,16 @@
+
+
 # 羚羊 - 抖音运营平台
 
 体验地址：http://www.yesapi.top
+
+## 本地运行
+
+```bash
+npm install
+npm run serve
+npm run build
+```
 
 ## 运行效果截图
 登录页：  
